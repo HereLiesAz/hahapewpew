@@ -10,7 +10,6 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 
 | Workflow | Execution | Outcome |
 | --- | --- | --- |
-| Aive OpenCode Agent | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Faive-opencode-agent.yml)](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Faive-opencode-agent.yml&view=run) |
 | Shift S2.7 visual QA | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Fshift-s27-qa.yml)](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Fshift-s27-qa.yml&view=run) |
 | Regenerate Tab reference GLB | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Ftab-asset-build.yml)](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Ftab-asset-build.yml&view=run) |
 | Fetch and inspect Victoria GLB | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Ftab-victoria-source.yml)](https://workflows.hereliesaz.workers.dev/outcome/1223020502?workflow=.github%2Fworkflows%2Ftab-victoria-source.yml&view=run) |
